@@ -4,6 +4,8 @@ out
 dist
 coverage
 portfolio-v2
+tsconfig.tsbuildinfo
+.claude
 
 .env
 .env.local
